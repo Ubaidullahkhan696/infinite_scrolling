@@ -1,0 +1,13 @@
+.list{
+    background-color: bisque;
+    padding: 20px;
+    color: blue;
+    width: 30%;
+}
+
+.list h1{
+    background-color: aqua;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+}
